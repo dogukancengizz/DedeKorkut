@@ -1,49 +1,35 @@
 # DedeKorkut
 
-**Dede Korkut: Sözün İzinde** is a four-stage game created by **Doğukan Cengiz** ([@dogukancengizz](https://github.com/dogukancengizz)).
+**Dede Korkut: Sözün İzinde** is a small four-stage game created by **M. Doğukan Cengiz** ([`dogukancengizz`](https://github.com/dogukancengizz)).
 
 > This was the first game idea I took action on — not the first project I finished.
 
-## About the project
+## About
 
-I came up with the idea at the end of 8th grade in 2024. I wanted to make it a school project, but it did not move forward at the time, so I archived the idea.
+I first came up with this idea near the end of 8th grade in 2024. I wanted to make it a school project about the richness of the Turkish language, but it did not move forward at the time, so I archived it.
 
-In 11th grade, an in-school competition gave me the opportunity to bring it back. I revived the idea and rebuilt the game from scratch in two days, adding a few new sections for the competition. I completed the project in December 2026 and later made a small patch.
+In 11th grade, an in-school competition gave me a reason to bring the idea back. I rebuilt the game from scratch in two days, completed it in December 2026 and later made a small patch.
 
 ## Gameplay
 
-- **4 stages**
-- Fight spelling-error bugs in **Dil Fight** battles.
+- Four stages.
+- Fight spelling-error bugs through **Dil Fight**.
 - Face **Tung Tung Sahur** as the final boss.
-- A small school project inspired by the richness of the Turkish language.
 
 ## Built with
 
-- **Python**
-- My own custom Python game engine
-- No third-party game engine
-- Windows x64 executable
+- Python
+- My own custom Python engine (no off-the-shelf game engine)
 
 ## Download
 
-The repository intentionally contains only this `README.md`. The game executable is distributed separately as an asset on **[GitHub Releases](https://github.com/dogukancengizz/DedeKorkut/releases/latest)**.
+The repository intentionally contains only this `README.md`. Game builds are published separately as assets on [GitHub Releases](https://github.com/dogukancengizz/DedeKorkut/releases/latest). Download the latest Windows executable from the latest release.
 
-Download `DedeKorkutSozunIzinde.exe` from the latest release and run it on 64-bit Windows.
+## Project information
 
-## Project details
-
-- **Project name:** DedeKorkut
+- **Repository:** [DedeKorkut](https://github.com/dogukancengizz/DedeKorkut)
 - **Game title:** Dede Korkut: Sözün İzinde
-- **Developer:** Doğukan Cengiz
-- **Status:** Completed
-- **Release:** [Latest release](https://github.com/dogukancengizz/DedeKorkut/releases/latest)
+- **Developer:** Muhammed Doğukan Cengiz (`dogukancengizz`)
+- **Idea:** 2024
+- **Completed:** December 2026
 
-## Author
-
-**Doğukan Cengiz**  
-GitHub: [@dogukancengizz](https://github.com/dogukancengizz)  
-Portfolio: [Dede Korkut: Sözün İzinde](https://dogukancengiz.com/projects/dede-korkut-sozun-izinde/)
-
-## License
-
-No open-source license has been specified. All rights are reserved by the author unless a license is added to this repository.
